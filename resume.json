@@ -35,7 +35,6 @@
 				"Projektowanie i rozwój REST API w NestJS: modelowanie danych w PostgreSQL z TypeORM, walidacja DTO, uwierzytelnianie JWT (wydawanie tokenów, walidacja, refresh) oraz dostęp oparty o role.",
 				"Realizacja całego produktu end-to-end: panel administracyjny, API i aplikacja kliencka w jednym projekcie, od wymagań po wdrożenie.",
 				"Integracja systemów zewnętrznych: płatności (Stripe, ING Pay), ERP/CRM i sklepy klientów, przekazywanie skonfigurowanych produktów do wycen i zamówień.",
-				"Środowiska i wdrożenia w Dockerze: lokalna baza i poczta w Compose oraz konteneryzacja i restart API na serwerze.",
 				"Projekt i wdrożenie firmowego szablonu panelu administracyjnego (Mantine, TanStack Query/Table/Virtual), przyjętego w ponad 10 projektach: layout i theming, kontrola dostępu oparta o role, generyczne widoki i formularze CRUD oraz typowana warstwa API.",
 				"Widoki oparte na danych z sortowaniem, filtrowaniem i paginacją po stronie serwera oraz wieloetapowe formularze i procesy biznesowe (statusy, akceptacje, przepływy zamówień).",
 				"Interaktywne konfiguratory produktów 3D (Three.js) i 2D (PixiJS) powiązane z wyceną, zamówieniami i płatnościami.",

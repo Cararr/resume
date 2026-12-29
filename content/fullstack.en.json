@@ -13,7 +13,6 @@
 				"Designed and developed REST APIs in NestJS: PostgreSQL data modeling with TypeORM, DTO validation, JWT authentication (token issuance, validation, refresh) and role-based access.",
 				"Delivered the whole product end-to-end: admin panel, API and client application in one project, from requirements to deployment.",
 				"Integrated external systems: payments (Stripe, ING Pay), client ERP/CRM and shops, passing configured products to quotes and orders.",
-				"Set up Docker environments and deployments: local database and mail in Compose, plus containerized API restarts on the server.",
 				"Designed and rolled out the company-wide admin panel template (Mantine, TanStack Query/Table/Virtual), adopted in 10+ projects: layout and theming, role-based access control, generic CRUD views and forms, and a typed API layer.",
 				"Built data-heavy views with server-side sorting, filtering and pagination, and multi-step forms and business workflows (statuses, approvals, order flows).",
 				"Delivered interactive 3D (Three.js) and 2D (PixiJS) product configurators connected to pricing, orders and payments.",
