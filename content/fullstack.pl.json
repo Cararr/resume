@@ -1,0 +1,56 @@
+{
+	"basics": {
+		"label": "Full Stack Engineer (React / Node.js / NestJS)",
+		"summary": "Full Stack Engineer z 5-letnim doświadczeniem w TypeScript. Buduję aplikacje od interfejsu do API: React i Next.js po stronie klienta oraz REST API w NestJS z PostgreSQL i TypeORM. W wielu projektach odpowiadam za cały produkt: panel administracyjny, backend, integracje płatności i systemów klienta oraz wdrożenie. Konfiguratory 2D/3D w PixiJS i Three.js łączę z wyceną i zamówieniami."
+	},
+	"work": [
+		{
+			"company": "Effectivity Sp. z o.o.",
+			"position": "Full Stack Engineer",
+			"startDate": "2021-11-01",
+			"summary": "Dostarczam aplikacje B2B end-to-end: frontend w React i Next.js, panele administracyjne oraz REST API w NestJS. Często odpowiadam za cały produkt: od modelu danych i uwierzytelniania po UI, integracje i wdrożenie. Uczestniczę w spotkaniach z klientem przy doprecyzowaniu wymagań, estymacji i omówieniu rozwiązań technicznych.",
+			"highlights": [
+				"Projektowanie i rozwój REST API w NestJS: modelowanie danych w PostgreSQL z TypeORM, walidacja DTO, uwierzytelnianie JWT (wydawanie tokenów, walidacja, refresh) oraz dostęp oparty o role.",
+				"Realizacja całego produktu end-to-end: panel administracyjny, API i aplikacja kliencka w jednym projekcie, od wymagań po wdrożenie.",
+				"Integracja systemów zewnętrznych: płatności (Stripe, ING Pay), ERP/CRM i sklepy klientów, przekazywanie skonfigurowanych produktów do wycen i zamówień.",
+				"Środowiska i wdrożenia w Dockerze: lokalna baza i poczta w Compose oraz konteneryzacja i restart API na serwerze.",
+				"Projekt i wdrożenie firmowego szablonu panelu administracyjnego (Mantine, TanStack Query/Table/Virtual), przyjętego w ponad 10 projektach: layout i theming, kontrola dostępu oparta o role, generyczne widoki i formularze CRUD oraz typowana warstwa API.",
+				"Widoki oparte na danych z sortowaniem, filtrowaniem i paginacją po stronie serwera oraz wieloetapowe formularze i procesy biznesowe (statusy, akceptacje, przepływy zamówień).",
+				"Interaktywne konfiguratory produktów 3D (Three.js) i 2D (PixiJS) powiązane z wyceną, zamówieniami i płatnościami.",
+				"Wieloplatformowa aplikacja mobilna (Android, iOS) w Capacitor.js, z wykorzystaniem natywnych API urządzenia.",
+				"Tworzenie i wdrażanie wielokrotnego użytku Web Components.",
+				"Code review, decyzje architektoniczne i dobór stacku, estymacje oraz rozbijanie wymagań na zadania.",
+				"AI wpięte w proces dostarczania, na etapie planowania i implementacji: Cursor z MCP, skills i rules (zewnętrzne i własne) do researchu i wykonania. Architektura, estymacje i code review zostają po mojej stronie."
+			]
+		}
+	],
+	"skills": [
+		{
+			"name": "Biegła znajomość",
+			"keywords": ["TypeScript", "React"]
+		},
+		{
+			"name": "Dobra znajomość",
+			"keywords": [
+				"NestJS",
+				"Node.js",
+				"Next.js",
+				"TypeORM",
+				"REST API design",
+				"JWT auth",
+				"Mantine",
+				"TanStack Query",
+				"Three.js",
+				"PixiJS"
+			]
+		},
+		{
+			"name": "Podstawowa znajomość",
+			"keywords": ["PostgreSQL", "WebSockets (Socket.io)", "GSAP"]
+		},
+		{
+			"name": "Narzędzia",
+			"keywords": ["Cursor", "Claude Code", "MCP", "Git", "Jira", "Vite", "ESLint/Oxlint", "VSCode", "Docker"]
+		}
+	]
+}

@@ -1,18 +1,19 @@
 {
 	"$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
 	"meta": {
-		"x-lang": "en",
-		"gdprClause": "I consent to the processing of my personal data for the purposes necessary to carry out the recruitment process in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (GDPR)."
+		"x-lang": "pl",
+		"gdprClause": "Wyrażam zgodę na przetwarzanie moich danych osobowych dla potrzeb niezbędnych do realizacji procesu rekrutacji zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (RODO)."
 	},
 	"basics": {
 		"name": "Kamil Kacperek",
 		"email": "kamilkacperek91@gmail.com",
 		"phone": "+48 510 938 585",
+		"image": "https://raw.githubusercontent.com/Cararr/resume/main/assets/avatar1.jpg",
 		"location": {
-			"address": "Wrocław (commute) · remote · hybrid",
+			"address": "Wrocław (dojazd) · zdalnie · hybryda",
 			"city": "Świdnica",
 			"countryCode": "PL",
-			"region": "Lower Silesia"
+			"region": "Dolnośląskie"
 		},
 		"profiles": [
 			{
@@ -21,97 +22,99 @@
 				"url": "https://www.linkedin.com/in/kamil-kacperek-78b911141/"
 			}
 		],
-		"label": "Frontend Engineer (React / TypeScript)",
-		"summary": "Frontend Engineer with 5 years of experience building business web applications in React and TypeScript. I specialize in data-heavy interfaces (admin panels, server-side tables, multi-step forms and business workflows) built with Next.js, Mantine and TanStack Query. Backend experience with NestJS, TypeORM and PostgreSQL lets me design data models and APIs together with the frontend and integrate external systems (ERP/CRM, Stripe). I often own the frontend end-to-end: from requirements and estimates, through architecture decisions, to code review."
+		"label": "Full Stack Engineer (React / Node.js / NestJS)",
+		"summary": "Full Stack Engineer z 5-letnim doświadczeniem w TypeScript. Buduję aplikacje od interfejsu do API: React i Next.js po stronie klienta oraz REST API w NestJS z PostgreSQL i TypeORM. W wielu projektach odpowiadam za cały produkt: panel administracyjny, backend, integracje płatności i systemów klienta oraz wdrożenie. Konfiguratory 2D/3D w PixiJS i Three.js łączę z wyceną i zamówieniami."
 	},
 	"work": [
 		{
 			"company": "Effectivity Sp. z o.o.",
-			"position": "Frontend Engineer",
+			"position": "Full Stack Engineer",
 			"startDate": "2021-11-01",
-			"summary": "I deliver React/Next.js (TypeScript) applications for B2B clients, from admin panels and product configurators to a mobile app, often as the sole frontend developer on a project. I build REST APIs in NestJS alongside the client layer and integrate them with clients' systems. I take part in client meetings to refine requirements, estimate work and discuss technical options.",
+			"summary": "Dostarczam aplikacje B2B end-to-end: frontend w React i Next.js, panele administracyjne oraz REST API w NestJS. Często odpowiadam za cały produkt: od modelu danych i uwierzytelniania po UI, integracje i wdrożenie. Uczestniczę w spotkaniach z klientem przy doprecyzowaniu wymagań, estymacji i omówieniu rozwiązań technicznych.",
 			"highlights": [
-				"Designed and rolled out the company-wide admin panel template (Mantine, TanStack Query/Table/Virtual), adopted in 10+ projects: layout and theming, role-based access control, generic CRUD views and forms, a typed API layer with unified error handling.",
-				"Built data-heavy views with server-side sorting, filtering and pagination, and virtualized lists for large datasets.",
-				"Implemented multi-step forms and business workflows (statuses, approvals, order flows) with a clear split between server state (TanStack Query) and client state (Redux Toolkit).",
-				"Developed REST APIs in NestJS: PostgreSQL data modeling with TypeORM, DTO validation, JWT authentication (token issuance, validation, refresh) and role-based access.",
-				"Integrated external systems: client ERP/CRM and third-party REST APIs (passing configured products to quotes and orders), Stripe payments.",
-				"Built a cross-platform mobile app (Android, iOS) with Capacitor.js, using native device APIs.",
-				"Created and shipped reusable Web Components.",
-				"Delivered interactive 3D (Three.js) and 2D (PixiJS) product configurators connected to ordering flows.",
-				"Code review, architecture and stack decisions, estimates and breaking requirements down into tasks.",
-				"I use AI inside the delivery flow, at planning and implementation: Cursor with MCP, skills and rules (external and my own) for research and execution. Architecture, estimates and code review stay with me."
+				"Projektowanie i rozwój REST API w NestJS: modelowanie danych w PostgreSQL z TypeORM, walidacja DTO, uwierzytelnianie JWT (wydawanie tokenów, walidacja, refresh) oraz dostęp oparty o role.",
+				"Realizacja całego produktu end-to-end: panel administracyjny, API i aplikacja kliencka w jednym projekcie, od wymagań po wdrożenie.",
+				"Integracja systemów zewnętrznych: płatności (Stripe, ING Pay), ERP/CRM i sklepy klientów, przekazywanie skonfigurowanych produktów do wycen i zamówień.",
+				"Środowiska i wdrożenia w Dockerze: lokalna baza i poczta w Compose oraz konteneryzacja i restart API na serwerze.",
+				"Projekt i wdrożenie firmowego szablonu panelu administracyjnego (Mantine, TanStack Query/Table/Virtual), przyjętego w ponad 10 projektach: layout i theming, kontrola dostępu oparta o role, generyczne widoki i formularze CRUD oraz typowana warstwa API.",
+				"Widoki oparte na danych z sortowaniem, filtrowaniem i paginacją po stronie serwera oraz wieloetapowe formularze i procesy biznesowe (statusy, akceptacje, przepływy zamówień).",
+				"Interaktywne konfiguratory produktów 3D (Three.js) i 2D (PixiJS) powiązane z wyceną, zamówieniami i płatnościami.",
+				"Wieloplatformowa aplikacja mobilna (Android, iOS) w Capacitor.js, z wykorzystaniem natywnych API urządzenia.",
+				"Tworzenie i wdrażanie wielokrotnego użytku Web Components.",
+				"Code review, decyzje architektoniczne i dobór stacku, estymacje oraz rozbijanie wymagań na zadania.",
+				"AI wpięte w proces dostarczania, na etapie planowania i implementacji: Cursor z MCP, skills i rules (zewnętrzne i własne) do researchu i wykonania. Architektura, estymacje i code review zostają po mojej stronie."
 			]
 		},
 		{
-			"company": "Medical Sector",
-			"position": "Physiotherapist",
+			"company": "Branża medyczna",
+			"position": "Fizjoterapeuta",
 			"startDate": "2016-10-01",
 			"endDate": "2021-11-01",
-			"summary": "Clinical work with patients, requiring teamwork, clear communication and decision-making under time pressure. I now use these skills daily in client-facing IT projects."
+			"summary": "Praca z pacjentami w środowisku klinicznym, wymagająca współpracy zespołowej, jasnej komunikacji i podejmowania decyzji pod presją czasu. Te umiejętności wykorzystuję na co dzień w projektach IT prowadzonych z klientem."
 		}
 	],
 	"education": [
 		{
-			"institution": "University School of Physical Education in Wrocław",
-			"area": "Physiotherapy",
-			"studyType": "Master’s Degree",
+			"institution": "Akademia Wychowania Fizycznego we Wrocławiu",
+			"area": "Fizjoterapia",
+			"studyType": "Magister",
 			"startDate": "2010-10-01",
 			"endDate": "2016-07-01"
 		}
 	],
 	"languages": [
 		{
-			"language": "Polish",
-			"fluency": "Native"
+			"language": "Polski",
+			"fluency": "Ojczysty"
 		},
 		{
-			"language": "English",
-			"fluency": "B2 (professional working proficiency)"
+			"language": "Angielski",
+			"fluency": "B2 (swobodna komunikacja w środowisku zawodowym)"
 		}
 	],
 	"skills": [
 		{
-			"name": "Proficient in",
+			"name": "Biegła znajomość",
 			"keywords": [
-				"React",
 				"TypeScript",
-				"Mantine",
-				"TanStack Query/Table/Virtual",
-				"SCSS"
+				"React"
 			]
 		},
 		{
-			"name": "Good knowledge of",
+			"name": "Dobra znajomość",
 			"keywords": [
+				"NestJS",
+				"Node.js",
 				"Next.js",
-				"Redux Toolkit",
-				"Node.js (NestJS)",
 				"TypeORM",
-				"PostgreSQL",
 				"REST API design",
 				"JWT auth",
-				"Capacitor",
+				"Mantine",
+				"TanStack Query",
 				"Three.js",
 				"PixiJS"
 			]
 		},
 		{
-			"name": "Basic knowledge of",
+			"name": "Podstawowa znajomość",
 			"keywords": [
+				"PostgreSQL",
 				"WebSockets (Socket.io)",
 				"GSAP"
 			]
 		},
 		{
-			"name": "Tools",
+			"name": "Narzędzia",
 			"keywords": [
 				"Cursor",
+				"Claude Code",
+				"MCP",
 				"Git",
 				"Jira",
 				"Vite",
 				"ESLint/Oxlint",
-				"VSCode"
+				"VSCode",
+				"Docker"
 			]
 		}
 	]

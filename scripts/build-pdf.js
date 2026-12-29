@@ -6,7 +6,7 @@ const { execSync } = require("child_process");
 const root = path.join(__dirname, "..");
 const contentDir = path.join(root, "content");
 
-const VARIANTS = ["tech", "visual"];
+const VARIANTS = ["frontend_tech", "frontend_visual", "fullstack"];
 const LANGS = ["en", "pl"];
 
 function readJson(fileName) {

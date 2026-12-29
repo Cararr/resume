@@ -41,7 +41,6 @@
 				"Redux Toolkit",
 				"Node.js (NestJS)",
 				"TypeORM",
-				"PostgreSQL",
 				"REST API design",
 				"JWT auth",
 				"Capacitor",
@@ -51,11 +50,11 @@
 		},
 		{
 			"name": "Podstawowa znajomość",
-			"keywords": ["WebSockets (Socket.io)", "GSAP"]
+			"keywords": ["PostgreSQL", "WebSockets (Socket.io)", "GSAP"]
 		},
 		{
 			"name": "Narzędzia",
-			"keywords": ["Cursor", "Git", "Jira", "Vite", "ESLint/Oxlint", "VSCode"]
+			"keywords": ["Cursor", "Claude Code", "MCP", "Git", "Jira", "Vite", "ESLint/Oxlint", "VSCode", "Docker"]
 		}
 	]
 }

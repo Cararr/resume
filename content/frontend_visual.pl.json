@@ -46,7 +46,7 @@
 		},
 		{
 			"name": "Narzędzia",
-			"keywords": ["Cursor", "Git", "Vite", "ESLint/Oxlint", "Jira", "VSCode"]
+			"keywords": ["Cursor", "Claude Code", "MCP", "Git", "Vite", "ESLint/Oxlint", "Jira", "VSCode", "Docker"]
 		}
 	]
 }

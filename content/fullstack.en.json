@@ -1,0 +1,56 @@
+{
+	"basics": {
+		"label": "Full Stack Engineer (React / Node.js / NestJS)",
+		"summary": "Full Stack Engineer with 5 years of experience in TypeScript. I build applications from UI to API: React and Next.js on the client, and REST APIs in NestJS with PostgreSQL and TypeORM. On many projects I own the whole product: admin panel, backend, payment and client-system integrations, and deployment. I connect 2D/3D configurators in PixiJS and Three.js to pricing and orders."
+	},
+	"work": [
+		{
+			"company": "Effectivity Sp. z o.o.",
+			"position": "Full Stack Engineer",
+			"startDate": "2021-11-01",
+			"summary": "I deliver B2B applications end-to-end: React/Next.js frontends, admin panels and REST APIs in NestJS. I often own the whole product, from the data model and authentication through UI, integrations and deployment. I take part in client meetings to refine requirements, estimate work and discuss technical options.",
+			"highlights": [
+				"Designed and developed REST APIs in NestJS: PostgreSQL data modeling with TypeORM, DTO validation, JWT authentication (token issuance, validation, refresh) and role-based access.",
+				"Delivered the whole product end-to-end: admin panel, API and client application in one project, from requirements to deployment.",
+				"Integrated external systems: payments (Stripe, ING Pay), client ERP/CRM and shops, passing configured products to quotes and orders.",
+				"Set up Docker environments and deployments: local database and mail in Compose, plus containerized API restarts on the server.",
+				"Designed and rolled out the company-wide admin panel template (Mantine, TanStack Query/Table/Virtual), adopted in 10+ projects: layout and theming, role-based access control, generic CRUD views and forms, and a typed API layer.",
+				"Built data-heavy views with server-side sorting, filtering and pagination, and multi-step forms and business workflows (statuses, approvals, order flows).",
+				"Delivered interactive 3D (Three.js) and 2D (PixiJS) product configurators connected to pricing, orders and payments.",
+				"Built a cross-platform mobile app (Android, iOS) with Capacitor.js, using native device APIs.",
+				"Created and shipped reusable Web Components.",
+				"Code review, architecture and stack decisions, estimates and breaking requirements down into tasks.",
+				"I use AI inside the delivery flow, at planning and implementation: Cursor with MCP, skills and rules (external and my own) for research and execution. Architecture, estimates and code review stay with me."
+			]
+		}
+	],
+	"skills": [
+		{
+			"name": "Proficient in",
+			"keywords": ["TypeScript", "React"]
+		},
+		{
+			"name": "Good knowledge of",
+			"keywords": [
+				"NestJS",
+				"Node.js",
+				"Next.js",
+				"TypeORM",
+				"REST API design",
+				"JWT auth",
+				"Mantine",
+				"TanStack Query",
+				"Three.js",
+				"PixiJS"
+			]
+		},
+		{
+			"name": "Basic knowledge of",
+			"keywords": ["PostgreSQL", "WebSockets (Socket.io)", "GSAP"]
+		},
+		{
+			"name": "Tools",
+			"keywords": ["Cursor", "Claude Code", "MCP", "Git", "Jira", "Vite", "ESLint/Oxlint", "VSCode", "Docker"]
+		}
+	]
+}
